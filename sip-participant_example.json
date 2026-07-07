@@ -1,0 +1,9 @@
+{
+  "sip_trunk_id": "ST_####",
+  "sip_call_to": "+####",
+  "room_name": "####",
+  "participant_identity": "sip-test",
+  "participant_name": "Test Caller",
+  "krisp_enabled": true,
+  "wait_until_answered": true
+}
